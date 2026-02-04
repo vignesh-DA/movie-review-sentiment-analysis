@@ -1,0 +1,11 @@
+tensorflow>=2.16.1,<2.21.0
+protobuf<4.0.0
+streamlit>=1.28.0
+pandas
+numpy<2
+scikit-learn
+tensorboard
+matplotlib
+keras
+h5py
+scikeras
